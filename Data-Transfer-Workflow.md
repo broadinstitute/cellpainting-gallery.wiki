@@ -1,5 +1,5 @@
 1. Contact a maintainer asking to deposit data, following the instructions in the [contribution docs](https://broadinstitute.github.io/cellpainting-gallery/contributing_to_cpg.html#contributing-data-to-the-gallery).
-1. The Maintainer will assign a dataset identifier (e.g., `cpg0031`) by incrementing the identifier of the most recent dataset in the dataset [list](https://github.com/broadinstitute/cellpainting-gallery/blob/main/documentation/prefixes.md).
+1. The Maintainer will assign a dataset identifier (e.g., `cpg0031`) by incrementing the identifier of the most recent dataset in the dataset [list](https://github.com/broadinstitute/cellpainting-gallery/blob/main/documentation/prefixes.md), and update the list with the new identifier.
 1. The Maintainer will create a new [discussion](https://github.com/broadinstitute/cellpainting-gallery/discussions) using the dataset identifier as the title, which will be used to track the progress of this workflow
 1. The Maintainer will identify an internal Champion for the project.
 1. The Champion and the Contributor will discuss the structure of the data, ensuring it follows the guidelines discussed in the [contribution docs](https://broadinstitute.github.io/cellpainting-gallery/contributing_to_cpg.html#contributing-data-to-the-gallery).
