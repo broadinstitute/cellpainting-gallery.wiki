@@ -1,9 +1,11 @@
-1. Contact a maintainer asking to deposit data, following instructions [contribution docs](https://broadinstitute.github.io/cellpainting-gallery/contributing_to_cpg.html#contributing-data-to-the-gallery). They will create a new [discussion](https://github.com/broadinstitute/cellpainting-gallery/discussions), which will be used to track progress through this workflow and will identify an internal champion for the project.
-2. The champion and the contributor will discuss the structure of the data, ensuring it follows the guidelines discussed in the [contribution docs](https://broadinstitute.github.io/cellpainting-gallery/contributing_to_cpg.html#contributing-data-to-the-gallery). They will also come up with an appropriate name for the dataset (e.g. `cpg0031-caicedo-cmvip`). 
-3. The champion will request credentials for the contributor by specifying the prefix (email [@leoank](https://github.com/leoank) cc'ing the contributor). Each credential is for a single prefix on the staging bucket, multiple people can assume that same credential.
-4. The contributor will use provided credentials to upload data to the staging bucket, following [instructions](https://github.com/broadinstitute/cytoskel/blob/main/cytoskel/docs/access_cpg_staging.md) on accessing and using the credentials.
-5. The champion will verify data structure and gives go ahead to transfer from staging bucket to production bucket.
-6. A maintainer will do the transfer, using an automated process using AWS S3 Batch.
-7. A maintainer will will disable the staging prefix, delete the data from staging, and delete credentials. 
-
-Currently, tag [@leoank](https://github.com/leoank) for steps 6 and 7; in future could be any maintainer.
+1. Contact a maintainer asking to deposit data, following the instructions in the [contribution docs](https://broadinstitute.github.io/cellpainting-gallery/contributing_to_cpg.html#contributing-data-to-the-gallery).
+1. The Maintainer will assign a dataset identifier (e.g., `cpg0031`) by incrementing the identifier of the most recent dataset in the dataset [list](https://github.com/broadinstitute/cellpainting-gallery/blob/main/documentation/prefixes.md).
+1. The Maintainer will create a new [discussion](https://github.com/broadinstitute/cellpainting-gallery/discussions) using the dataset identifier as the title, which will be used to track the progress of this workflow
+1. The Maintainer will identify an internal Champion for the project.
+1. The Champion and the Contributor will discuss the structure of the data, ensuring it follows the guidelines discussed in the [contribution docs](https://broadinstitute.github.io/cellpainting-gallery/contributing_to_cpg.html#contributing-data-to-the-gallery).
+1. The Champion and the Contributor will come up with an appropriate name for the dataset (e.g., `cpg0031-caicedo-cmvip`).
+1. The Champion will request credentials for the Contributor by specifying the prefix (email [@leoank](https://github.com/leoank) and cc the Contributor). Each credential is for a single prefix on the staging bucket; multiple people can assume that same credential.
+1. The Contributor will use provided credentials to upload data to the staging bucket, following [instructions](https://github.com/broadinstitute/cytoskel/blob/main/cytoskel/docs/access_cpg_staging.md) on accessing and using the credentials.
+1. The Champion will verify data structure and give the go-ahead to transfer from the staging bucket to the production bucket.
+1. A Maintainer will perform the transfer using an automated process with AWS S3 Batch.
+1. A Maintainer will disable the staging prefix, delete the data from staging, and delete credentials. Currently, tag [@leoank](https://github.com/leoank) for the last two steps; in the future, it could be any Maintainer.
